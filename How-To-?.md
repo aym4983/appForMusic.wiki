@@ -7,3 +7,5 @@
 3. **Configurer les branches Git :**
 
 4. **Plugins utiles :**
+
+5. **Quelques liens :**
